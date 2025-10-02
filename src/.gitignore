@@ -1,0 +1,21 @@
+# Ignorar archivos compilados
+*.class
+
+# Ignorar archivos temporales de editores
+*.swp
+*.swo
+*.tmp
+
+# Ignorar configuraciones de IntelliJ IDEA
+.idea/
+*.iml
+
+# Ignorar configuraciones de VS Code (si usas)
+.vscode/
+
+# Ignorar logs
+*.log
+
+# Ignorar archivos del sistema
+.DS_Store
+Thumbs.db
